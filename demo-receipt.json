@@ -1,0 +1,13 @@
+{
+  "total_xlm": "100",
+  "memo": "invoice-2026-001",
+  "payments": [
+    {"name": "Ada (design)", "address": "GANPPFGKTFI55QAJZM5XA3F7Z36ESW5G46BUWROEJE4NJBWCP5QHOCR3", "percent": "60", "amount_xlm": "60"},
+    {"name": "Bola (backend)", "address": "GC3LUUOVNZG3FBYIAM743IJMPNANSLFQ6ZS2ZQVSBVE26HPX74OFGIU4", "percent": "40", "amount_xlm": "40"}
+  ],
+  "source": "GB6O4LOTSHSBQORGOCN2IWLH5CCGMGDOMKZVM44K4Y5SQPE4C4KPXT5K",
+  "tx_hash": "62c00b6714c5cdbc84a6d0565f534242d1d597b9e7b55336e84aa53b6a8fdd7d",
+  "ledger": 6504482,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/62c00b6714c5cdbc84a6d0565f534242d1d597b9e7b55336e84aa53b6a8fdd7d",
+  "balances_after_xlm": {"Ada (design)": "10060.0000000", "Bola (backend)": "10040.0000000"}
+}
